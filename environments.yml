@@ -11,3 +11,5 @@ dependencies:
   - pip
   - jupyter
   - seaborn
+  - pip:
+      - ipympl>=0.9.0
